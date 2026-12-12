@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팔자고정 개인정보처리방침 / Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.7; color: #1d1f23; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .muted { color: #666; font-size: .9rem; }
+  hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<h1>팔자고정 개인정보처리방침</h1>
+<p class="muted">시행일: 2026-12-13 · 개발자: Funtori · <a href="#en">English below</a></p>
+<p>팔자고정(이하 "앱")은 회원가입이나 로그인 없이 쓰는 2027 신년운세·사주 앱입니다. 만세력 계산과 풀이는 인터넷 없이 기기 안에서 이루어지며, 풀이 문장은 앱에 미리 들어 있는 글입니다. 아래에 적은 경우를 빼고는 앱에 입력한 정보를 개발자나 다른 곳으로 보내지 않습니다.</p>
+
+<h2>1. 기기에만 저장하는 정보</h2>
+<ul>
+  <li><b>출생 정보</b>: 본인과 사용자가 추가한 사람(최대 6명)의 생년월일, 태어난 시간(또는 "시간 모름"), 양력·음력과 윤달 여부, 출생지(시·도 목록에서 선택, 시간 보정용), 성별(대운 방향 계산용), 이름(선택), 관계. 이 정보는 기기 밖으로 나가지 않습니다. 기기의 Android Keystore 키로 암호화해 앱 저장공간에 보관하며, 기기 백업에도 넣지 않습니다.</li>
+  <li><b>풀이와 기록</b>: 풀이 결과, 궁합 결과, 받은 AI 답변, 앱 설정, 질문권 잔액과 구매 확인 기록, 광고 간격 기록, 아직 보내지 못한 신고. 앱 저장공간에만 보관합니다.</li>
+  <li>설정과 질문권 잔액은 기기의 Android 백업을 켜 둔 경우 사용자의 Google 계정 백업에 포함될 수 있습니다(다시 설치했을 때 돌아오도록). 개발자는 이 백업을 볼 수 없습니다.</li>
+  <li>지우는 방법: 앱의 설정 &gt; "모든 데이터 지우기"로 프로필, 풀이, 설정, 설치 식별자를 지울 수 있습니다(구매하거나 받은 질문권 잔액은 남습니다). 앱을 삭제하면 기기의 모든 앱 데이터가 함께 삭제됩니다.</li>
+</ul>
+
+<h2>2. 점쟁이한테 추가 질문 (AI, 선택)</h2>
+<p>풀이를 본 뒤 [물어보기]를 누를 때만 동작합니다. 처음 쓸 때 안내 화면이 나오며, "안 쓸래요"를 고르거나 설정에서 AI 질문을 끄면 아무것도 보내지 않습니다. 버튼을 누르면 앱은 다음 정보만 개발자가 운영하는 중계 서버(Cloudflare Workers)를 거쳐 Anthropic의 AI 모델(Claude)로 보내 답을 받습니다.</p>
+<ul>
+  <li>사주 8글자(60갑자 번호. 태어난 시간을 모르면 6글자)와 거기서 계산한 특징 코드(예: 일간, 신강·신약, 용신, 2027년 세운과의 합·충)</li>
+  <li>풀이 판정 코드(점수와 등급, 키워드, 좋은 달과 주의할 달, 행운 색·숫자·방향, 대운 판정), 고른 점쟁이, 질문한 영역</li>
+  <li>사용자가 직접 쓴 질문(80자 이내). 질문에 이름, 연락처 같은 개인 정보를 쓰지 마세요.</li>
+  <li>앱 설치마다 무작위로 만든 식별자(하루 질문 횟수 제한용)</li>
+</ul>
+<p><b>보내지 않는 것</b>: 생년월일, 태어난 시간, 출생지, 이름, 관계, 성별, 광고 ID, 기기 고유번호.</p>
+<p>중계 서버는 위 내용을 저장하지 않습니다. 하루 사용 횟수(설치 식별자별 횟수)만 이틀 동안 보관한 뒤 지우고, 과도한 요청을 막기 위해 접속 IP 주소를 잠시 사용하며, 운영 기록에는 기능 이름과 사용량(토큰 수)만 남깁니다. Anthropic은 개발자를 대신해 요청을 처리하는 서비스 제공자이며, 보낸 내용은 Anthropic의 정책에 따라 처리됩니다: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>. AI가 쓴 답에는 "AI가 쓴 글" 표시가 붙습니다.</p>
+
+<h2>3. AI 답변 신고</h2>
+<p>AI 답변의 [신고]를 누르면 그 답변은 바로 숨겨지고, 답변 글과 고른 신고 사유가 중계 서버로 전송되어 개발자가 검토하는 데 쓰입니다. 이 신고 내용은 Cloudflare 운영 기록에 남았다가 Cloudflare의 보관 기간(며칠)이 지나면 자동으로 지워지며, 설치 식별자는 기록하지 않습니다. 인터넷이 없을 때 누른 신고는 기기에 보관했다가 연결되면 보냅니다.</p>
+
+<h2>4. 질문권 구매 (Google Play 결제)</h2>
+<p>추가 질문권은 Google Play 결제로만 판매합니다. 카드 번호 같은 결제 정보는 Google이 처리하며 개발자는 받지 않습니다. 앱은 구매가 맞는지 확인하기 위해 Google Play가 건네는 구매 정보(상품 ID, 구매 토큰, 구매 상태)를 받아 기기 안에서 서명을 확인하고 질문권 잔액에 더합니다. 개발자는 Google Play Console에서 주문 번호, 상품, 금액, 국가 같은 주문 기록을 볼 수 있으며, 이를 환불과 문의 처리에만 씁니다. Google의 처리 방식: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>5. 광고 (Google AdMob)</h2>
+<p>앱은 무료이며 Google AdMob 광고(배너, 새 풀이를 공개하기 전의 전면 광고, 사용자가 원할 때만 보는 보상형 광고)를 표시합니다. AdMob은 광고 제공과 측정, 부정 행위 방지를 위해 광고 ID, 기기 정보(기종, OS 버전, 언어), IP 주소에서 추정한 대략적인 위치, 광고 상호작용 정보, 비정상 종료와 진단 정보를 수집할 수 있습니다. 이 정보는 Google의 정책에 따라 처리됩니다.</p>
+<ul>
+  <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>Google이 파트너 앱의 데이터를 사용하는 방식: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p>기기 설정 &gt; Google &gt; 광고(또는 설정 &gt; 개인정보 보호 &gt; 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 유럽경제지역·영국·스위스 사용자에게는 광고를 요청하기 전에 Google 동의 화면(UMP)이 표시되며, 앱 설정의 "개인정보 설정"에서 언제든 선택을 바꿀 수 있습니다.</p>
+
+<h2>6. 권한</h2>
+<p>인터넷, 네트워크 상태 확인: 광고, AI 질문, 결제에 사용합니다. 부팅 완료 알림 받기: 홈 화면 위젯의 날짜 갱신에 사용합니다. 광고 ID(AdMob)와 결제(Google Play) 권한은 각 라이브러리가 추가합니다. 앱은 위치(GPS), 연락처, 카메라, 마이크, 저장공간 권한을 요청하지 않습니다.</p>
+
+<h2>7. 운세에 관한 안내</h2>
+<p>재미로 보는 운세예요. 건강, 돈, 법률처럼 중요한 결정은 전문가와 상의하세요. 앱의 풀이와 AI 답변은 의료, 법률, 투자 조언이 아닙니다.</p>
+
+<h2>8. 이용 연령</h2>
+<p>앱은 만 18세 이상 성인을 대상으로 하며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+<h2>9. 변경과 문의</h2>
+<p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+
+<hr>
+
+<h1 id="en">Paljagojeong (Fate Lock) Privacy Policy</h1>
+<p class="muted">Effective: 2026-12-13 · Developer: Funtori</p>
+<p>Paljagojeong ("the app") is a 2027 Korean saju (four pillars) fortune app that works without an account or login. The chart and the reading are computed on the device without the internet, and the reading text is pre-written and bundled with the app. Except as described below, nothing you enter is sent to the developer or anyone else.</p>
+
+<h2>1. Data kept only on your device</h2>
+<ul>
+  <li><b>Birth data</b> for you and up to five more people: birth date, birth time (or "unknown"), solar or lunar calendar and leap month, birthplace (a province from a list, used for the time correction), gender (used only for the direction of the 10-year cycles), an optional name, and the relation. It never leaves the device. It is encrypted with an Android Keystore key and stored in the app's private storage, and it is excluded from device backups.</li>
+  <li><b>Readings and records</b>: readings, compatibility results, AI answers you received, settings, your question-credit balance and purchase records, ad pacing counters, and reports not yet sent. Stored in the app's private storage only.</li>
+  <li>If Android backup is on, the settings and the credit balance may be included in your own Google account backup so that they return after a reinstall. The developer cannot see that backup.</li>
+  <li>Deleting: Settings &gt; "모든 데이터 지우기" (delete all data) removes profiles, readings, settings and the install identifier (purchased or earned question credits stay). Uninstalling the app removes all of its data from the device.</li>
+</ul>
+
+<h2>2. Follow-up questions (AI, optional)</h2>
+<p>This runs only when you tap [물어보기] (ask) after a reading. A notice is shown on first use; if you choose not to use it, or turn AI questions off in settings, nothing is sent. When you ask, the app sends only the following, through a relay server run by the developer (Cloudflare Workers), to Anthropic's AI model (Claude) to get an answer:</p>
+<ul>
+  <li>the eight characters of the chart (as 60-cycle indices; six if the birth time is unknown) and feature codes calculated from them;</li>
+  <li>the reading's verdict codes (scores and grades, keywords, good and caution months, lucky colour, number and direction, the 10-year cycle verdict), the chosen fortune-teller and the section you asked about;</li>
+  <li>the question you typed (up to 80 characters). Please do not put names or contact details in it;</li>
+  <li>a random identifier created per installation (for the daily question limit).</li>
+</ul>
+<p><b>Never sent</b>: birth date, birth time, birthplace, name, relation, gender, the advertising ID or hardware identifiers.</p>
+<p>The relay server does not store this content. It keeps only a daily usage count per install identifier for two days, uses the IP address briefly to block excessive requests, and logs only the feature name and usage (token counts). Anthropic processes requests on the developer's behalf as a service provider, under its policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>. AI answers are labelled "AI가 쓴 글" (written by AI).</p>
+
+<h2>3. Reporting an AI answer</h2>
+<p>Tapping [신고] (report) on an AI answer hides it at once and sends the answer text and the reason you chose to the relay server for the developer to review. Reports stay in Cloudflare's logs and are deleted automatically after Cloudflare's retention period (a few days); the install identifier is not logged. A report made while offline is kept on the device and sent when you are online.</p>
+
+<h2>4. Buying question credits (Google Play Billing)</h2>
+<p>Extra question credits are sold only through Google Play Billing. Google handles payment details such as card numbers; the developer never receives them. To confirm a purchase, the app receives purchase information from Google Play (product ID, purchase token, purchase state), verifies its signature on the device and adds the credits. In the Google Play Console the developer can see order records such as the order number, product, price and country, and uses them only for refunds and support. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+<h2>5. Advertising (Google AdMob)</h2>
+<p>The app is free and shows Google AdMob ads (a banner, an interstitial before a new reading is revealed, and opt-in rewarded ads). AdMob may collect the advertising ID, device information (model, OS version, language), approximate location inferred from the IP address, ad interaction data, and crash and diagnostic data to serve and measure ads and to prevent fraud. This data is handled under Google's policies: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>. You can reset or delete the advertising ID in your device settings. Users in the EEA, the UK and Switzerland see Google's consent form (UMP) before any ad request and can change their choice at any time under "개인정보 설정" (privacy settings) in the app.</p>
+
+<h2>6. Permissions</h2>
+<p>Internet and network state: ads, AI questions and billing. Receive boot completed: refreshing the home-screen widget's date. The advertising ID (AdMob) and billing (Google Play) permissions are added by those libraries. The app does not request location (GPS), contacts, camera, microphone or storage permissions.</p>
+
+<h2>7. About the readings</h2>
+<p>The readings are for entertainment. For important decisions about health, money or legal matters, consult a professional. Readings and AI answers are not medical, legal or financial advice.</p>
+
+<h2>8. Age</h2>
+<p>The app is intended for adults aged 18 and over and does not knowingly collect children's personal data.</p>
+
+<h2>9. Changes and contact</h2>
+<p>Changes to this policy will be posted on this page. Contact: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+</body>
+</html>
