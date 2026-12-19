@@ -11,6 +11,7 @@
 </style>
 </head>
 <body>
+<p class="muted"><a href="#en">English</a></p>
 <h1>몸무게 실화냐 개인정보처리방침</h1>
 <p class="muted">시행일: 2026-12-11 · 최종 수정: 2026-12-12 (인바디 기록 추가) · 개발자: Funtori</p>
 <p>몸무게 실화냐(이하 "앱")는 회원가입이나 로그인 없이 기기 안에서 동작하는 체중 기록 앱입니다. 아래 AI 기능을 쓸 때를 빼고, 앱이 기록한 정보를 개발자에게 보내지 않습니다.</p>
@@ -42,5 +43,42 @@
 <p>앱은 만 18세 이상 성인을 대상으로 하며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 <h2>변경과 문의</h2>
 <p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+<hr>
+<div lang="en">
+<h1 id="en">Scale Shock (몸무게 실화냐) Privacy Policy</h1>
+<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · English text added 2026-12-19</p>
+<p>Scale Shock ("the app") records your weight on your phone without an account. Apart from the AI feature described below, nothing the app records is sent to the developer.</p>
+<h2>Data stored on your phone</h2>
+<p>Weight records (date, weight), body composition records (date and the numbers you save, such as weight, muscle mass, body fat mass and percentage), start and goal weight, height (if you enter it), and lock and display settings are stored only on your phone and are removed when you uninstall the app. If Android backup is on, this data may be part of the backup in your own Google account, which you manage in your phone's settings. "Export backup file" creates a file in the place you choose; you manage that file.</p>
+<h2>Body composition records</h2>
+<p>If you enter a result sheet with a photo, the text in it is read on your phone by Google ML Kit text recognition, and the photo is deleted right after reading. The photo and the body composition numbers are not sent to any server, also not to the AI feature. The recognition model is part of the app and works offline. To improve the feature and find errors, ML Kit may send Google information such as the device model, OS and app version and processing time, but not the photo or the recognised text.</p>
+<p>Taking a photo opens your phone's camera app, and choosing a picture opens the system photo picker, so the app reads only the one picture you choose and has no camera, photo or storage permission.</p>
+<h2>AI feature (optional)</h2>
+<p>The short comment from the scale works only when you press its button, and you can turn it off in the settings. It is not offered in some countries. When you press the button, the app sends only the following through a relay server run by the developer (Cloudflare Workers) to Anthropic's AI model (Claude), which writes the text:</p>
+<ul>
+  <li>Today's weight, the change since the last record and since the start, the number of days recorded, and the goal weight with the remaining amount (if set). Height, BMI, dates and body composition numbers are not sent.</li>
+  <li>A random identifier made for this installation, used for the daily limit. No name, contact details, advertising ID or device ID is sent.</li>
+</ul>
+<p>The relay server does not store this content. It keeps only the number of uses per day and installation for two days. It uses the IP address for a moment to prevent excessive requests. The operating log holds only the feature name and the amount of text processed. Anthropic processes the request as a service provider on the developer's behalf, under its own policies: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
+<p>If you press "Report" next to an AI text, that text and your reason are sent to the developer for review (without the installation identifier).</p>
+<p>The AI feature is switched off in the EEA, the United Kingdom and Switzerland: the relay server refuses a request from there at once, without storing it or passing it on to Anthropic, and the app then hides the feature.</p>
+<h2>Ads (Google AdMob)</h2>
+<p>The app is free and shows ads from Google AdMob. To serve and measure ads and to prevent fraud, AdMob may collect the advertising ID, device information (model, OS version, language), an approximate location estimated from the IP address, and information about ad interactions. Google handles this data under its own policies.</p>
+<ul>
+  <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p>You can reset or delete your advertising ID in your phone's settings (Google &gt; Ads). In the European Economic Area, the United Kingdom and Switzerland, a consent form is shown before ads are requested, and you can change your choice at any time under the privacy settings in the app.</p>
+<h2>Permissions</h2>
+<p>Internet and network state: for ads and the AI feature. Biometrics: only if you turn on the app lock; your phone's security system handles the fingerprint or face data and the app never receives it. The app does not ask for notification, location, camera or contacts permissions.</p>
+<h2>Health</h2>
+<p>The app records and shows weight and body composition numbers. It does not give medical diagnosis, treatment or advice.</p>
+<h2>Users in the EEA, the United Kingdom and Switzerland</h2>
+<p>Ads data is processed on the basis of your consent. You can withdraw your consent in the app at any time. You can ask us for access to your data, or for its correction or deletion, object to its processing, and complain to your local data protection authority.</p>
+<h2>Children</h2>
+<p>The app is made for adults (18 and over). We do not knowingly collect personal information from children.</p>
+<h2>Changes and contact</h2>
+<p>We publish changes to this policy on this page. Contact: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+</div>
 </body>
 </html>
