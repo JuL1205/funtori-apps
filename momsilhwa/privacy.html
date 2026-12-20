@@ -13,7 +13,7 @@
 <body>
 <p class="muted"><a href="#en">English</a></p>
 <h1>몸무게 실화냐 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-12-11 · 최종 수정: 2026-12-12 (인바디 기록 추가) · 개발자: Funtori</p>
+<p class="muted">시행일: 2026-12-11 · 최종 수정: 2026-12-20 (AI 기능에 언어 코드 추가) · 개발자: Funtori</p>
 <p>몸무게 실화냐(이하 "앱")는 회원가입이나 로그인 없이 기기 안에서 동작하는 체중 기록 앱입니다. 아래 AI 기능을 쓸 때를 빼고, 앱이 기록한 정보를 개발자에게 보내지 않습니다.</p>
 <h2>기기에 저장하는 정보</h2>
 <p>사용자가 입력한 체중 기록(날짜, 체중), 인바디(체성분) 기록(측정일과 사용자가 저장한 체중·골격근량·체지방량·체지방률 등의 숫자), 시작 체중과 목표 체중, 키(입력한 경우), 잠금과 화면 설정을 기기에만 저장합니다. 앱을 삭제하면 함께 삭제됩니다. 기기의 Android 백업을 켜 둔 경우 Google 계정 백업에 포함될 수 있습니다. "백업 파일 내보내기"를 쓰면 사용자가 고른 위치에 기록 파일이 만들어지며, 그 파일의 관리는 사용자에게 있습니다.</p>
@@ -24,6 +24,7 @@
 <p>"체중계 한마디"는 사용자가 버튼을 누를 때만 동작하며, 설정에서 끌 수 있습니다. 버튼을 누르면 앱은 다음 정보만 개발자가 운영하는 중계 서버(Cloudflare Workers)를 거쳐 Anthropic의 AI 모델(Claude)로 보내 문장을 만듭니다.</p>
 <ul>
   <li>오늘 체중, 직전 기록과 시작 대비 변화량, 기록한 날 수, 목표 체중과 남은 양(설정한 경우). 키, BMI, 날짜, 인바디 숫자는 보내지 않습니다.</li>
+  <li>휴대폰 언어 코드(답을 그 언어로 쓰기 위해).</li>
   <li>앱 설치마다 무작위로 만든 식별자(하루 사용 횟수 제한용). 이름, 연락처, 광고 ID, 기기 고유번호는 보내지 않습니다.</li>
 </ul>
 <p>중계 서버는 위 내용을 저장하지 않으며, 하루 사용 횟수(설치 식별자별 횟수)만 이틀 동안 보관한 뒤 지웁니다. 과도한 요청을 막기 위해 접속 IP 주소를 잠시 사용합니다. 운영 기록에는 기능 이름과 사용량(토큰 수)만 남깁니다. Anthropic은 개발자를 대신해 요청을 처리하는 서비스 제공자이며, 보낸 내용은 Anthropic의 정책에 따라 처리됩니다: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
@@ -46,7 +47,7 @@
 <hr>
 <div lang="en">
 <h1 id="en">Scale Shock (몸무게 실화냐) Privacy Policy</h1>
-<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · English text added 2026-12-19</p>
+<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · Last updated 2026-12-20 (language code for the AI feature)</p>
 <p>Scale Shock ("the app") records your weight on your phone without an account. Apart from the AI feature described below, nothing the app records is sent to the developer.</p>
 <h2>Data stored on your phone</h2>
 <p>Weight records (date, weight), body composition records (date and the numbers you save, such as weight, muscle mass, body fat mass and percentage), start and goal weight, height (if you enter it), and lock and display settings are stored only on your phone and are removed when you uninstall the app. If Android backup is on, this data may be part of the backup in your own Google account, which you manage in your phone's settings. "Export backup file" creates a file in the place you choose; you manage that file.</p>
@@ -57,6 +58,7 @@
 <p>The short comment from the scale works only when you press its button, and you can turn it off in the settings. It is not offered in some countries. When you press the button, the app sends only the following through a relay server run by the developer (Cloudflare Workers) to Anthropic's AI model (Claude), which writes the text:</p>
 <ul>
   <li>Today's weight, the change since the last record and since the start, the number of days recorded, and the goal weight with the remaining amount (if set). Height, BMI, dates and body composition numbers are not sent.</li>
+  <li>Your phone's language code, so that the text is written in that language.</li>
   <li>A random identifier made for this installation, used for the daily limit. No name, contact details, advertising ID or device ID is sent.</li>
 </ul>
 <p>The relay server does not store this content. It keeps only the number of uses per day and installation for two days. It uses the IP address for a moment to prevent excessive requests. The operating log holds only the feature name and the amount of text processed. Anthropic processes the request as a service provider on the developer's behalf, under its own policies: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>

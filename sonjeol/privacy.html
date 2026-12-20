@@ -13,7 +13,7 @@
 <body>
 <p class="muted"><a href="#en">English</a></p>
 <h1>담배손절 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-12-11 · 개발자: Funtori</p>
+<p class="muted">시행일: 2026-12-11 · 최종 수정: 2026-12-20 (AI 기능에 언어·통화 코드 추가) · 개발자: Funtori</p>
 <p>담배손절(이하 "앱")은 회원가입이나 로그인 없이 기기 안에서 동작하는 금연 카운터입니다. 아래 AI 기능을 쓸 때를 빼고, 앱이 기록한 정보를 개발자에게 보내지 않습니다.</p>
 <h2>기기에 저장하는 정보</h2>
 <p>금연 시작 시각, 담배 한 갑 가격과 하루 개비 수(입력한 경우), 끊는 이유, 다시 시작한 기록, 금연 각서, 위젯과 화면 설정을 기기에만 저장합니다. 앱을 삭제하면 함께 삭제됩니다. 기기의 Android 백업을 켜 둔 경우 Google 계정 백업에 포함될 수 있습니다.</p>
@@ -21,6 +21,7 @@
 <p>"참아 한마디"와 "AI로 각서 쓰기"는 사용자가 버튼을 누를 때만 동작하며, 설정에서 끌 수 있습니다. 버튼을 누르면 앱은 다음 정보만 개발자가 운영하는 중계 서버(Cloudflare Workers)를 거쳐 Anthropic의 AI 모델(Claude)로 보내 문장을 만듭니다.</p>
 <ul>
   <li>참아 한마디: 금연 기간, 아낀 돈, 안 피운 개비 수, 끊는 이유(입력한 경우), 시간대. AI로 각서 쓰기: 금연 시작일과 끊는 이유.</li>
+  <li>휴대폰 언어 코드(답을 그 언어로 쓰기 위해). 참아 한마디는 아낀 돈의 통화 코드도 보냅니다.</li>
   <li>앱 설치마다 무작위로 만든 식별자(하루 사용 횟수 제한용). 이름, 연락처, 광고 ID, 기기 고유번호는 보내지 않습니다.</li>
 </ul>
 <p>중계 서버는 위 내용을 저장하지 않으며, 하루 사용 횟수(설치 식별자별 횟수)만 이틀 동안 보관한 뒤 지웁니다. 과도한 요청을 막기 위해 접속 IP 주소를 잠시 사용합니다. 운영 기록에는 기능 이름과 사용량(토큰 수)만 남깁니다. Anthropic은 개발자를 대신해 요청을 처리하는 서비스 제공자이며, 보낸 내용은 Anthropic의 정책에 따라 처리됩니다: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
@@ -43,7 +44,7 @@
 <hr>
 <div lang="en">
 <h1 id="en">Smoke Breakup (담배손절) Privacy Policy</h1>
-<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · English text added 2026-12-19</p>
+<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · Last updated 2026-12-20 (language and currency code for the AI feature)</p>
 <p>Smoke Breakup ("the app") counts your smoke-free time on your phone without an account. Apart from the AI feature described below, nothing the app records is sent to the developer.</p>
 <h2>Data stored on your phone</h2>
 <p>The time you quit, the price of a pack and cigarettes per day (if you enter them), your reason for quitting, restarts, your pledge, and widget and display settings are stored only on your phone and are removed when you uninstall the app. If Android backup is on, this data may be part of the backup in your own Google account, which you manage in your phone's settings.</p>
@@ -51,6 +52,7 @@
 <p>The short encouragement and the AI pledge works only when you press its button, and you can turn it off in the settings. It is not offered in some countries. When you press the button, the app sends only the following through a relay server run by the developer (Cloudflare Workers) to Anthropic's AI model (Claude), which writes the text:</p>
 <ul>
   <li>For the encouragement: smoke-free time, money saved, cigarettes not smoked, your reason (if entered) and the time of day. For the pledge: your quit date and your reason.</li>
+  <li>Your phone's language code, so that the text is written in that language. The encouragement also sends the currency code of the money saved.</li>
   <li>A random identifier made for this installation, used for the daily limit. No name, contact details, advertising ID or device ID is sent.</li>
 </ul>
 <p>The relay server does not store this content. It keeps only the number of uses per day and installation for two days. It uses the IP address for a moment to prevent excessive requests. The operating log holds only the feature name and the amount of text processed. Anthropic processes the request as a service provider on the developer's behalf, under its own policies: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
