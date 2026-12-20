@@ -13,6 +13,7 @@
 <body>
 <h1>골팟N빵 개인정보처리방침</h1>
 <p class="muted">시행일: 2026-12-11 · 개발자: Funtori</p>
+<p class="muted"><a href="#en">English</a></p>
 <p>골팟N빵(이하 "앱")은 회원가입이나 로그인 없이 기기 안에서 동작하는 공대 경매 분배금 계산 앱입니다. 아래 AI 기능을 쓸 때를 빼고, 앱에 입력한 정보를 개발자에게 보내지 않습니다.</p>
 <h2>기기에 저장하는 정보</h2>
 <p>사용자가 입력한 공대 기록(공대 이름, 공대원 닉네임과 역할, 사용자가 직접 적은 아이템 이름, 낙찰 금액, 공제 항목, 분배 규칙)과 앱 설정을 기기에만 저장합니다. 앱을 삭제하면 함께 삭제됩니다. 기기의 Android 백업을 켜 둔 경우 Google 계정 백업에 포함될 수 있습니다. 정산서를 공유하면 사용자가 고른 앱으로 정산서 글이나 그림이 전달되며, 그 뒤의 관리는 사용자와 받는 앱에 있습니다.</p>
@@ -21,6 +22,7 @@
 <ul>
   <li>숫자만: 총 판매 골드, 공대 인원, 분배 받는 사람 수, 1인 분배금, 최고 낙찰가, 분배 규칙 종류. 닉네임, 아이템 이름, 공대 이름, 날짜는 보내지 않습니다.</li>
   <li>앱 설치마다 무작위로 만든 식별자(하루 사용 횟수 제한용). 이름, 연락처, 광고 ID, 기기 고유번호는 보내지 않습니다.</li>
+  <li>앱을 한국어가 아닌 언어로 쓸 때: 답변에 쓸 언어 코드(예: en).</li>
 </ul>
 <p>중계 서버는 위 내용을 저장하지 않으며, 하루 사용 횟수(설치 식별자별 횟수)만 이틀 동안 보관한 뒤 지웁니다. 과도한 요청을 막기 위해 접속 IP 주소를 잠시 사용합니다. 운영 기록에는 기능 이름과 사용량(토큰 수)만 남깁니다. Anthropic은 개발자를 대신해 요청을 처리하는 서비스 제공자이며, 보낸 내용은 Anthropic의 정책에 따라 처리됩니다: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
 <p>AI가 쓴 문장 옆의 "신고"를 누르면 그 문장과 신고 사유가 개발자에게 전송되어 검토에 쓰입니다(설치 식별자는 기록하지 않습니다).</p>
@@ -39,5 +41,38 @@
 <p>앱은 만 18세 이상 성인을 대상으로 하며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 <h2>변경과 문의</h2>
 <p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+<hr>
+<div lang="en">
+<h1 id="en">GDKPay (골팟N빵) Privacy Policy</h1>
+<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · English text added 2026-12-20</p>
+<p>GDKPay ("the app") splits the in-game gold of a raid auction on your phone, without an account. Apart from the AI feature described below, nothing you enter in the app is sent to the developer.</p>
+<h2>Data stored on your phone</h2>
+<p>The raids you enter (raid name, player nicknames and roles, item names you type, gold amounts, costs and split rules) and the app settings are stored only on your phone and are removed when you uninstall the app. If Android backup is on, this data may be part of the backup in your own Google account, which you manage in your phone's settings. When you share a payout sheet, its text or picture goes to the app you choose; from then on you and the receiving app are responsible for it.</p>
+<h2>AI feature (optional)</h2>
+<p>The "AI payout line" works only when you press its button, and you can turn it off in the settings. It is not offered in some countries. When you press the button, the app sends only the following through a relay server run by the developer (Cloudflare Workers) to Anthropic's AI model (Claude), which writes the line:</p>
+<ul>
+  <li>Total gold, number of players, number of players with a cut, cut per player, highest bid, the kind of split rule, and a code for the app's language. Nicknames, item names, raid names and dates are not sent.</li>
+  <li>A random identifier made for this installation, used for the daily limit. No name, contact details, advertising ID or device ID is sent.</li>
+</ul>
+<p>The relay server does not store this content. It keeps only the number of uses per day and installation for two days. It uses the IP address for a moment to prevent excessive requests. The operating log holds only the feature name and the amount of text processed. Anthropic processes the request as a service provider on the developer's behalf, under its own policies: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
+<p>If you press "Report" next to an AI text, that text and your reason are sent to the developer for review (without the installation identifier).</p>
+<h2>Ads (Google AdMob)</h2>
+<p>The app is free and shows ads from Google AdMob. To serve and measure ads and to prevent fraud, AdMob may collect the advertising ID, device information (model, OS version, language), an approximate location estimated from the IP address, and information about ad interactions. Google handles this data under its own policies.</p>
+<ul>
+  <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p>You can reset or delete your advertising ID in your phone's settings (Google &gt; Ads). In the European Economic Area, the United Kingdom and Switzerland, a consent form is shown before ads are requested, and you can change your choice at any time under the privacy settings in the app.</p>
+<h2>Permissions</h2>
+<p>Internet and network state: for ads and the AI feature. The app does not ask for notification, location, camera, contacts or storage permissions.</p>
+<h2>In-game gold, no real money</h2>
+<p>The app only calculates how in-game gold is split. It has no conversion to real money, no prices and no real-money trading, and it does not help with trades that break a game's terms. The app is an unofficial tool and is not affiliated with any game company.</p>
+<h2>Users in the EEA, the United Kingdom and Switzerland</h2>
+<p>Ads data is processed on the basis of your consent, and you can withdraw your consent in the app at any time. The AI feature runs only at your request, when you press its button. You can ask us for access to your data, or for its correction or deletion, object to its processing, and complain to your local data protection authority.</p>
+<h2>Children</h2>
+<p>The app is made for adults (18 and over). We do not knowingly collect personal information from children.</p>
+<h2>Changes and contact</h2>
+<p>We publish changes to this policy on this page. Contact: <a href="mailto:jul.funtory@gmail.com">jul.funtory@gmail.com</a></p>
+</div>
 </body>
 </html>
