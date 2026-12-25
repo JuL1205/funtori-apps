@@ -13,17 +13,17 @@
 <body>
 <p class="muted"><a href="#en">English</a></p>
 <h1>몸무게 실화냐 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-12-11 · 최종 수정: 2026-12-20 (AI 기능에 언어 코드 추가) · 개발자: Funtori</p>
+<p class="muted">시행일: 2026-12-25 · 최종 수정: 2026-12-20 (AI 기능에 언어 코드 추가) · 개발자: Funtori</p>
 <p>몸무게 실화냐(이하 "앱")는 회원가입이나 로그인 없이 기기 안에서 동작하는 체중 기록 앱입니다. 아래 AI 기능을 쓸 때를 빼고, 앱이 기록한 정보를 개발자에게 보내지 않습니다.</p>
 <h2>기기에 저장하는 정보</h2>
-<p>사용자가 입력한 체중 기록(날짜, 체중), 인바디(체성분) 기록(측정일과 사용자가 저장한 체중·골격근량·체지방량·체지방률 등의 숫자), 시작 체중과 목표 체중, 키(입력한 경우), 잠금과 화면 설정을 기기에만 저장합니다. 앱을 삭제하면 함께 삭제됩니다. 기기의 Android 백업을 켜 둔 경우 Google 계정 백업에 포함될 수 있습니다. "백업 파일 내보내기"를 쓰면 사용자가 고른 위치에 기록 파일이 만들어지며, 그 파일의 관리는 사용자에게 있습니다.</p>
-<h2>인바디(체성분) 기록</h2>
-<p>사진으로 입력하면 사진 속 글자를 휴대폰 안에서 Google ML Kit 글자 인식으로 읽고, 사진은 읽은 직후 지워요. 사진과 인바디 숫자는 어떤 서버로도 보내지 않고, 체중계 한마디(AI)에도 보내지 않아요. 인바디 기록은 휴대폰과 사용자가 직접 내보낸 백업 파일에만 저장돼요. 글자 인식 모델은 앱 안에 들어 있어서 따로 내려받지 않고 인터넷 없이도 읽어요. ML Kit는 기능 개선과 오류 진단을 위해 기기 모델, OS·앱 버전, 처리 시간 같은 정보를 Google에 보낼 수 있지만, 사진이나 인식한 글자는 보내지 않아요.</p>
+<p>사용자가 입력한 체중 기록(날짜, 체중), 체성분 기록(측정일과 사용자가 저장한 체중·골격근량·체지방량·체지방률 등의 숫자), 시작 체중과 목표 체중, 키(입력한 경우), 잠금과 화면 설정을 기기에만 저장합니다. 앱을 삭제하면 함께 삭제됩니다. 기기의 Android 백업을 켜 둔 경우 Google 계정 백업에 포함될 수 있습니다. "백업 파일 내보내기"를 쓰면 사용자가 고른 위치에 기록 파일이 만들어지며, 그 파일의 관리는 사용자에게 있습니다.</p>
+<h2>체성분 기록</h2>
+<p>사진으로 입력하면 사진 속 글자를 휴대폰 안에서 Google ML Kit 글자 인식으로 읽고, 사진은 읽은 직후 지워요. 사진과 체성분 숫자는 어떤 서버로도 보내지 않고, 체중계 한마디(AI)에도 보내지 않아요. 체성분 기록은 휴대폰과 사용자가 직접 내보낸 백업 파일에만 저장돼요. 글자 인식 모델은 앱 안에 들어 있어서 따로 내려받지 않고 인터넷 없이도 읽어요. ML Kit는 기능 개선과 오류 진단을 위해 기기 모델, OS·앱 버전, 처리 시간 같은 정보를 Google에 보낼 수 있지만, 사진이나 인식한 글자는 보내지 않아요.</p>
 <p>"결과지 찍기"는 기기의 카메라 앱을 열어 사진 한 장을 받고, "앨범·캡처에서 고르기"는 시스템 사진 선택기에서 사용자가 고른 사진 한 장만 읽습니다. 그래서 앱은 카메라나 사진·저장공간 권한을 요청하지 않습니다.</p>
 <h2>AI 기능 (선택)</h2>
 <p>"체중계 한마디"는 사용자가 버튼을 누를 때만 동작하며, 설정에서 끌 수 있습니다. 버튼을 누르면 앱은 다음 정보만 개발자가 운영하는 중계 서버(Cloudflare Workers)를 거쳐 Anthropic의 AI 모델(Claude)로 보내 문장을 만듭니다.</p>
 <ul>
-  <li>오늘 체중, 직전 기록과 시작 대비 변화량, 기록한 날 수, 목표 체중과 남은 양(설정한 경우). 키, BMI, 날짜, 인바디 숫자는 보내지 않습니다.</li>
+  <li>오늘 체중, 직전 기록과 시작 대비 변화량, 기록한 날 수, 목표 체중과 남은 양(설정한 경우). 키, BMI, 날짜, 체성분 숫자는 보내지 않습니다.</li>
   <li>휴대폰 언어 코드(답을 그 언어로 쓰기 위해).</li>
   <li>앱 설치마다 무작위로 만든 식별자(하루 사용 횟수 제한용). 이름, 연락처, 광고 ID, 기기 고유번호는 보내지 않습니다.</li>
 </ul>
@@ -47,7 +47,7 @@
 <hr>
 <div lang="en">
 <h1 id="en">Scale Shock (몸무게 실화냐) Privacy Policy</h1>
-<p class="muted">Effective date: 2026-12-11 · Developer: Funtori · Last updated 2026-12-20 (language code for the AI feature)</p>
+<p class="muted">Effective date: 2026-12-25 · Developer: Funtori · Last updated 2026-12-20 (language code for the AI feature)</p>
 <p>Scale Shock ("the app") records your weight on your phone without an account. Apart from the AI feature described below, nothing the app records is sent to the developer.</p>
 <h2>Data stored on your phone</h2>
 <p>Weight records (date, weight), body composition records (date and the numbers you save, such as weight, muscle mass, body fat mass and percentage), start and goal weight, height (if you enter it), and lock and display settings are stored only on your phone and are removed when you uninstall the app. If Android backup is on, this data may be part of the backup in your own Google account, which you manage in your phone's settings. "Export backup file" creates a file in the place you choose; you manage that file.</p>
